@@ -1,0 +1,9 @@
+{
+  "id": "personal-gdrive-sync",
+  "name": "Personal Google Drive Sync",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Private personal Google Drive two-way sync using your own Google Cloud OAuth credentials (Windows, Android, iPad).",
+  "author": "Personal",
+  "isDesktopOnly": false
+}

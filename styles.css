@@ -1,0 +1,139 @@
+.pgd-settings .pgd-status-card {
+  padding: 12px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  border: 1px solid var(--background-modifier-border);
+}
+
+.pgd-settings .pgd-connected {
+  background: rgba(46, 160, 67, 0.12);
+  border-color: rgba(46, 160, 67, 0.45);
+}
+
+.pgd-settings .pgd-disconnected {
+  background: rgba(210, 153, 34, 0.12);
+  border-color: rgba(210, 153, 34, 0.45);
+}
+
+.pgd-settings .pgd-status-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.pgd-settings .pgd-status-meta {
+  font-size: 0.85em;
+  color: var(--text-muted);
+}
+
+.pgd-settings .pgd-help-text {
+  font-size: 0.88em;
+  color: var(--text-muted);
+  margin-top: 0;
+}
+
+.pgd-settings .pgd-details {
+  margin: 8px 0 16px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+}
+
+.pgd-settings .pgd-details summary {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.pgd-settings .pgd-details-body {
+  margin-top: 10px;
+}
+
+.pgd-settings .pgd-textarea {
+  width: 100%;
+  font-family: var(--font-monospace);
+  font-size: 0.85em;
+  margin-bottom: 8px;
+}
+
+.pgd-settings .pgd-dryrun-box {
+  padding: 10px 12px;
+  margin: 8px 0 14px;
+  border-radius: 6px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  font-size: 0.88em;
+}
+
+.pgd-settings .pgd-dryrun-list {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  max-height: 180px;
+  overflow-y: auto;
+  font-family: var(--font-monospace);
+  font-size: 0.9em;
+}
+
+.pgd-settings .pgd-warn-text {
+  color: var(--text-error);
+  font-weight: 500;
+}
+
+.pgd-settings .pgd-auth-error-box {
+  padding: 12px 14px;
+  margin: 8px 0 14px;
+  border-radius: 8px;
+  background: rgba(215, 58, 73, 0.12);
+  border: 1px solid rgba(215, 58, 73, 0.45);
+  font-size: 0.88em;
+}
+
+.pgd-settings .pgd-auth-error-text {
+  margin-top: 6px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--font-monospace);
+  font-size: 0.9em;
+}
+
+.pgd-settings .pgd-auth-error-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.pgd-settings .pgd-log-box {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pgd-settings .pgd-log-row {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border-left: 3px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  font-size: 0.86em;
+}
+
+.pgd-settings .pgd-log-success {
+  border-left-color: #2ea043;
+}
+
+.pgd-settings .pgd-log-warning {
+  border-left-color: #d29922;
+}
+
+.pgd-settings .pgd-log-aborted,
+.pgd-settings .pgd-log-error {
+  border-left-color: #d73a49;
+}
+
+.pgd-settings .pgd-log-head {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.pgd-settings .pgd-log-msg {
+  color: var(--text-muted);
+  word-break: break-word;
+}
